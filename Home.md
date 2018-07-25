@@ -1,5 +1,5 @@
-##  Welcome to the wiki! 
-Below you can find some useful links regarding this theme.
+###  Welcome to the wiki! 
+Below you can find some useful links regarding this theme. 🤪
 
 - [Installation](https://github.com/Extum/flarum-theme-material/wiki/Installation)
 - [Updating](https://github.com/Extum/flarum-theme-material/wiki/Updating)
