@@ -1,5 +1,3 @@
-# Installation
-
 Firstly, thank you for supporting this theme by attempting to installing on your own Flarum forum. 🙏
 
 Installation of the theme is so easy as eating a piece of cake 🍰
