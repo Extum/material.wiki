@@ -1,4 +1,4 @@
-# Welcome to the Material Design Theme by Extum wiki! 
+# Welcome to the Material Design Theme wiki! 
 Below you can find some useful links regarding this theme.
 
 - Installation
